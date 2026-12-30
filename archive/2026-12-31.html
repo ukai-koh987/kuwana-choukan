@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="KUWANA朝刊 2026年12月31日（木）">
+<meta property="og:description" content="経済・政治・行政・税制・国際経済を不動産の目線で">
+<title>KUWANA朝刊</title>
+<meta name="description" content="KUWANA朝刊 2026年12月31日号：経済・政治・行政・税制・国際経済を不動産の目線で">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a morning paper for a property team, read on phones on the go
+   IDEA a Japanese broadsheet: red masthead box, ruled columns, market table, two "pages" (国内 / 国際経済)
+   PICTURE market board with day and month comparisons + each lead story's own chart
+   COLOUR white paper, black ink, newspaper red accent, slate blue support; night = dark slate
+   TYPE Noto Serif JP 900 headlines + Noto Sans JP body
+   LAYOUT laptop: board in 3 columns, lead + chart side by side; phone: board 2 columns, one column, share bar fixed at bottom */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#12171b);--ink:light-dark(#141414,#eceff1);--mute:light-dark(#575c60,#a3acb2);--rule:light-dark(#dcdfe1,#2c353b);--red:light-dark(#c8102e,#ff5a6e);--blue:light-dark(#2e6f8e,#7cc0de);--panel:light-dark(#eef3f5,#1b2329);--line:#06c755}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:110px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans JP","Hiragino Sans",sans-serif;overflow-x:clip}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.mast{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 24px;padding-top:22px;padding-bottom:12px;border-bottom:3px double var(--ink)}
+.title{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.logo{flex:none;background:var(--red);color:#fff;font:900 clamp(24px,4.4vw,38px)/1 "Noto Serif JP",serif;padding:10px 14px 12px;letter-spacing:.02em;white-space:nowrap}
+.meta{font-size:14px;color:var(--mute);line-height:1.5}
+.meta b{display:block;color:var(--ink);font-size:17px}
+.tabs{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--rule)}
+.tabrow{display:flex;gap:0}
+.tab{flex:1 1 0;max-width:220px;text-align:center;text-decoration:none;font:900 17px/1 "Noto Serif JP",serif;padding:14px 8px 12px;border-bottom:3px solid transparent;min-height:48px}
+.tab[aria-current=page]{border-color:var(--red);color:var(--red)}
+.sub{display:flex;gap:4px 18px;overflow-x:auto;padding:4px 0 8px;font-size:14px;scrollbar-width:none}
+.sub::-webkit-scrollbar{display:none}
+.sub button{flex:none;background:none;border:0;padding:6px 0;min-height:36px;cursor:pointer;color:var(--mute)}
+.sub button:hover,.sub button:focus-visible{color:var(--red)}
+.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--rule);margin-top:18px}
+.tile{padding:12px 14px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.tile:nth-child(3n){border-right:0}
+.tile:nth-last-child(-n+3){border-bottom:0}
+.tile .k{font-size:14px;font-weight:700;line-height:1.4}
+.tile .t{font-size:13px;color:var(--mute);line-height:1.4}
+.tile .v{font:700 clamp(20px,2.6vw,26px)/1.3 "Noto Sans JP",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;margin:2px 0 4px}
+.tile .v small{font-size:14px;font-weight:500;margin-left:2px}
+.cmp2{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:0 8px;font-size:13px;line-height:1.6;margin:0}
+.cmp2 dt{color:var(--mute)}
+.cmp2 dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dn{color:var(--red)}.up{color:var(--blue)}.fl{color:var(--mute)}
+.brief{background:var(--panel);padding:16px 20px;margin:18px 0 0}
+.brief h2{font:900 18px/1.4 "Noto Serif JP",serif;margin:0 0 6px}
+.brief ol{margin:0;padding-left:1.4em}
+.brief li{margin:4px 0}
+.lead{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:32px;padding:26px 0 30px;border-bottom:1px solid var(--rule)}
+.kicker{display:inline-block;font-size:13px;font-weight:700;color:var(--red);border:1px solid var(--red);padding:1px 8px;margin-bottom:10px}
+h1{font:900 clamp(26px,4vw,42px)/1.25 "Noto Serif JP",serif;margin:0 0 14px;text-wrap:balance}
+.lead p{margin:0 0 12px}
+.why{border-left:3px solid var(--red);padding:4px 0 4px 14px;margin:16px 0}
+.why b{display:block;font-size:14px;color:var(--red)}
+.chart{background:var(--panel);padding:18px 20px}
+.chart h3{font:900 18px/1.4 "Noto Serif JP",serif;margin:0 0 4px}
+.chart .s{font-size:13px;color:var(--mute);margin:0 0 14px}
+.bar{display:grid;grid-template-columns:7.6em minmax(0,1fr) 4.4em;align-items:center;gap:10px;margin:10px 0;font-size:15px}
+.bar .t{height:28px;background:color-mix(in srgb,var(--ink) 8%,transparent);position:relative}
+.bar .f{position:absolute;inset:0 auto 0 0;background:var(--blue)}
+.bar.hot .f{background:var(--red)}
+.bar .v{font-weight:700;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+.sec{padding:26px 0 8px;border-bottom:1px solid var(--rule)}
+.sec>h2{font:900 22px/1.3 "Noto Serif JP",serif;margin:0 0 14px;display:flex;align-items:center;gap:10px}
+.sec>h2::before{content:"";width:12px;height:12px;background:var(--red);flex:none}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}
+.item{padding:14px 0 18px;border-top:1px solid var(--rule)}
+.item h3{font:900 19px/1.45 "Noto Serif JP",serif;margin:0 0 6px}
+.item p{margin:0 0 8px;font-size:15.5px}
+.tags{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;font-size:13px;color:var(--mute)}
+.imp{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--ink);white-space:nowrap}
+.imp i{display:inline-flex;gap:3px}
+.imp i s{width:9px;height:9px;border-radius:50%;background:var(--rule)}
+.imp i s.on{background:var(--red)}
+.src a{color:var(--blue)}
+.re{background:var(--panel);padding:8px 12px;margin:8px 0;font-size:14.5px}
+.re b{color:var(--red)}
+.cmp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+.drow{display:grid;grid-template-columns:7.4em minmax(0,1fr) minmax(0,1fr) 4.4em;align-items:center;margin:7px 0;font-size:15px}
+.drow .l{padding-right:8px}
+.drow .n,.drow .p{height:22px;position:relative}
+.drow .n{border-right:1px solid var(--ink)}
+.drow .n i{position:absolute;right:0;top:0;bottom:0;background:var(--red)}
+.drow .p i{position:absolute;left:0;top:0;bottom:0;background:var(--blue)}
+.drow .v{text-align:right;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+#c-lead-j .drow{grid-template-columns:10em minmax(0,1fr) minmax(0,1fr) 4.4em}
+.rates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:6px}
+.rate{background:var(--bg);padding:12px 14px}
+.rate span{display:block;font-size:13px;color:var(--mute)}
+.rate b{font:700 24px/1.3 "Noto Sans JP",sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums}
+.rate em{display:block;font-style:normal;font-size:13px;font-weight:700}
+.cal{list-style:none;margin:0;padding:0}
+.cal li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:14px;padding:10px 0;border-top:1px solid var(--rule)}
+.cal time{font:900 19px/1.35 "Noto Serif JP",serif}
+.cal span{font-size:15px}
+.cal small{display:block;color:var(--mute);font-size:13px}
+.view[hidden]{display:none}
+.share{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:20px 0 6px}
+.share p{flex:1 1 100%;margin:0;font-size:14px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 18px;border:1px solid var(--ink);background:var(--bg);text-decoration:none;font-weight:700;font-size:15px;cursor:pointer}
+.btn.line{background:var(--line);border-color:var(--line);color:#fff}
+.btn:focus-visible,.tab:focus-visible,.sub button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.toast{font-size:14px;color:var(--blue);min-height:1.5em}
+footer{padding:16px 0 40px;font-size:13px;color:var(--mute)}
+.dock{display:none}
+@media(max-width:760px){.lead,.cmp{grid-template-columns:minmax(0,1fr);gap:22px}.grid{grid-template-columns:minmax(0,1fr)}
+  .board{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tile:nth-child(3n){border-right:1px solid var(--rule)}.tile:nth-child(2n){border-right:0}
+  .tile:nth-last-child(-n+3){border-bottom:1px solid var(--rule)}.tile:nth-last-child(-n+2){border-bottom:0}
+  .item h3{font-size:18px}
+  .dock{display:flex;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:20;padding:8px max(12px,env(safe-area-inset-left,0px)) calc(8px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--rule)}
+  .dock .btn{flex:1;min-height:44px;padding:0 10px;font-size:14px}
+  footer{padding-bottom:96px}
+  .tab{max-width:none}}
+@media(max-width:520px){.cmp2{grid-template-columns:minmax(0,1fr)}.cmp2 dt{margin-top:4px}.cmp2 dd{font-size:14px;white-space:normal}.mast .meta:last-child{width:100%}}
+@media(max-width:420px){.tile{padding:10px 10px}.logo{font-size:24px;padding:9px 12px 10px}.bar{grid-template-columns:6.4em minmax(0,1fr) 3.9em}.drow{grid-template-columns:6em minmax(0,1fr) minmax(0,1fr) 4em}.rates{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.view{animation:fade .25s ease-out}@keyframes fade{from{opacity:.4}to{opacity:1}}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="mast">
+      <div class="title"><div class="logo">KUWANA朝刊</div>
+        <div class="meta"><b>2026年12月31日（木）</b>経済・政治・行政・税制を不動産の目線で</div></div>
+      <div class="meta">毎朝8:30配信</div>
+    </div>
+  </div>
+  <nav class="tabs" aria-label="ページ">
+    <div class="wrap">
+      <div class="tabrow"><a class="tab" href="#japan" data-v="japan">国内</a><a class="tab" href="#world" data-v="world">国際経済</a></div>
+      <div class="sub" id="sub"></div>
+    </div>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="board" id="board" aria-label="主要指標"></section>
+
+  <!-- ===== 国内 ===== -->
+  <div class="view" id="v-japan">
+    <section class="brief" aria-label="今日の3行まとめ"><h2>今日の3行まとめ</h2><ol><li>税制：賃貸物件の相続税の新しい評価は<b>あす1月1日</b>から始まります。今の住宅資金贈与の非課税は<b>今日31日</b>が期限です。事業承継の新特例と非上場株の見直しは、<b>1月21日</b>召集で調整中の国会で法律になるのを待ちます。</li><li>大手5行の1月の住宅ローン金利が出ました。10年固定は三菱UFJ（<b>−0.160pt</b>）など3行が下げ、りそなは<b>+0.330pt</b>の上げです。</li><li>大納会の日経平均は<b>61,060円</b>でした。1年で<b>10,721円</b>上がり、上げ幅は過去最大です。長期金利は<b>2.771%</b>でした。</li></ol></section>
+<article class="lead" id="j-top"><div><span class="kicker">一面 ・ 住宅ローン</span><h1>1月の住宅ローン金利、10年固定は三菱UFJなど3行が引き下げ　りそなは固定+0.330pt・変動も引き上げ　銀行で差が広がる</h1><p>大手銀行5行は<b>12月30日</b>、2027年<b>1月</b>に使う住宅ローン金利を発表しました。10年固定型のいちばん低い金利は、三菱UFJ銀行が<b>3.430%</b>（<b>−0.160pt</b>）、みずほ銀行が<b>3.350%</b>（<b>−0.050pt</b>）、三井住友信託銀行が<b>4.275%</b>（<b>−0.030pt</b>）に下げました。三井住友銀行は<b>3.600%</b>で据え置きです（MediaDogs）。</p><p>引き下げの理由は、12月中ごろまでの長期金利の低下を反映したためです（共同通信）。一方で、りそな銀行は10年固定を<b>4.145%</b>（<b>+0.330pt</b>）に上げました。変動型も引き上げると報じられています（引き上げ後の数値は確認中）。三菱UFJ銀行の変動型は<b>1.445%</b>からで、ほかの4行は変動型を据え置きました。</p><p>ただ、長期金利は年末に再び上がり、<b>12月30日</b>は<b>2.771%</b>でした。1カ月前（<b>11月30日</b>）の<b>2.640%</b>より<b>0.131pt</b>高い水準です。フラット35の1月の金利は月初に発表されます。12月の<b>3.85%</b>から<b>3.55〜3.59%</b>に下がるとの予想があります（千日太郎氏）。</p><div class="why"><b>不動産への影響</b>1月に住宅ローンを実行する買い手には、固定型の負担が少し軽くなります。3,000万円を借りる場合、金利が0.16pt下がると総返済額は数十万円単位で変わります。一方で、銀行ごとの差は約0.9ptまで広がりました。事前審査は複数の銀行に出し、実行月の金利を比べるよう案内しましょう。年末の長期金利の上昇で、2月の固定金利は再び上がる可能性があります。「様子見」の買い手には、1月の金利で決める利点も伝えられます。</div><div class="tags"><span class="imp">影響度 <i><s class="on"></s><s class="on"></s><s></s></i> 中</span><span class="src">出典：<a href="https://mediadogs.jp/2026/12/30/mortgage-10year-fixed-january-2027/">MediaDogs（住宅ローン10年固定、2027年1月は三菱UFJなど3行が金利引き下げ、12月30日）</a> ／ <a href="https://ryukyushimpo.jp/kyodo/entry-5677376.html">共同通信（琉球新報、住宅ローン固定型、3行金利下げ 来年1月、りそな変動引き上げ、12月30日）</a> ／ <a href="https://www.zaikei.co.jp/article/20261230/885072.html">財経新聞（12月30日日本国債市場：債券先物は126円52銭で取引終了、12月30日）</a> ／ <a href="https://www.sbi-efinance.co.jp/contents/flat35_rate_forecast_202701/">SBIエステートファイナンス（2027年1月フラット35金利予想　千日太郎）</a></span></div></div><div class="chart" aria-label="大手5行の10年固定金利"><h3>大手5行の10年固定金利（1月）</h3><p class="s">いちばん低い金利・2027年1月適用</p><div id="c-lead-j"></div><p class="note">赤は12月より上げた銀行。12月からの変化：みずほ−0.050pt、三菱UFJ−0.160pt、三井住友±0pt、りそな+0.330pt、三井住友信託−0.030pt。MediaDogs（12月30日）による。</p></div></article>
+<section class="sec" id="j-tax"><h2>税制</h2><div class="grid"><div class="item" style="break-inside:auto"><h3>相続・事業承継ウォッチ　賃貸物件の新しい評価はあすから　事業承継の新特例と非上場株は1月21日召集で調整中の国会へ</h3><p><b>最新の状況：</b><b>30日</b>から<b>31日</b>朝にかけて、相続税や事業承継税制の新しい決定の報道はありません。政府・与党は通常国会を<b>1月21日</b>に召集する方向で調整しています（報道）。税制改正の法律案は予算と一緒に審議され、2月末の衆議院の通過を目指すとみられています（見込み）。</p><p><b>賃貸物件の新しい評価（決定・国税庁の通達）：</b><b>あす2027年1月1日</b>以後の相続・贈与から始まります。亡くなる前などの<b>5年以内</b>に買った（建てた）賃貸物件は、原則として買った値段をもとにした「通常の取引価額」で評価します。5年は「引渡しの日」から数えます。小口化商品（少ない金額で買える不動産の共同所有の商品）は、買った時期に関係なく同じ扱いです。銀行は今日から年末年始の休みです。書面のない現金の贈与は相手の口座に入った日で年を判断するため、年内の振り込みによる贈与はもう間に合わない点に注意が必要です（専門家の解説）。</p><p><b>非上場株（市場で売買されない会社の株）：</b>類似業種比準方式（似た業種の上場会社の株価と比べて値段を決める方法）で、一定のオペレーティング・リース（節税に使われてきた航空機などの賃貸の仕組み）の損益を計算から外します。<b>2028年1月1日</b>以後の相続などから適用です（大綱）。評価方法全体の見直しは<b>3年程度</b>かけて論点を整理します（検討）。</p><p><b>事業承継税制：</b>新しい特例は<b>2028年1月1日〜2037年12月31日</b>の贈与・相続が対象です。全部の株が対象で、猶予は最大<b>100%</b>です。新しい計画の提出期限は<b>2032年12月31日</b>です（大綱）。今の特例は<b>2027年9月30日</b>（計画の提出）と<b>2027年12月31日</b>（適用）が期限で、延びません。11月の調査では、今の特例の期限を知るオーナーは<b>18.1%</b>、自社株の評価額を知らないオーナーは<b>50.5%</b>でした（オーナーズ社、182人）。</p><p><b>決まっていないこと：</b>①法律が成立する日、②リースの「一定の要件」の中身と今ある契約の扱い、③新しい特例の計画の様式や経過措置、④非上場株の評価全体の見直しの中身と時期。</p><div class="re"><b>不動産への影響</b>　年明けから、相続対策を目的にした賃貸物件の買いは減りやすくなります。買ってから5年たつまで評価が下がりにくいため、5年以内の物件を持つ人は「持つか売るか」の相談が増えそうです。事業承継では、今の特例の期限を知らないオーナーが多く、2027年は自社株と会社の不動産の整理の相談が増える可能性があります。期限を案内できれば、税理士と組んだ提案の機会になります。</div><div class="tags"><span class="imp">影響度 <i><s class="on"></s><s class="on"></s><s class="on"></s></i> 大</span><span class="src">出典：<a href="https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/261200/index.htm">国税庁（貸付用不動産の評価について・法令解釈通達、12月21日）</a> ／ <a href="https://media.crefty.jp/realestate/rental-property-5year-valuation-circular-final-2026/">税理士法人クレフティ（貸付用不動産の評価、12月21日に通達が確定）</a> ／ <a href="https://chester-tax.com/column/44654.html">チェスターNEWS（令和9年度税制改正大綱 資産税関係の要点、12月18日）</a> ／ <a href="https://prust.jp/column/unlisted-share-valuation-reform/">PRUST（非上場株式の評価見直しはどうなる？令和9年度大綱で決まったこと）</a> ／ <a href="https://prtimes.jp/main/html/rd/p/000000057.000084898.html">オーナーズ株式会社（非上場株式の評価見直しと事業承継に関する実態調査、11月24日）</a> ／ <a href="https://news.ksb.co.jp/ann/article/17165626">テレビ朝日系（ANN）（通常国会召集 1月21日を軸に調整）</a> ／ <a href="https://civic-ai.xyz/articles/tsujo-kokkai-2027">civic-ai（通常国会2027はいつから？予算・税制の審議日程、12月25日時点）</a></span></div></div><div class="item"><h3>住宅資金贈与の非課税、今の制度は今日31日まで　1月からは3年延長の予定　結婚・子育て資金の一括贈与は3月31日で終わり</h3><p>住宅を買うためのお金を親などからもらうときの非課税の今の期限は、今日<b>12月31日</b>です。大綱では<b>2027年1月1日</b>から<b>3年</b>延ばし、<b>2029年12月31日</b>までにします（法律の成立が前提）。</p><p>上限を上げるのは「特定受贈者」（40歳未満の夫婦や18歳未満の子と同居する人など）だけです。良質な新築で<b>1,500万円</b>、良質な中古で<b>1,200万円</b>、一般の住宅で<b>700万円</b>です。一方、結婚・子育て資金の一括贈与の非課税は、延長されず<b>2027年3月31日</b>で終わります（大綱）。</p><div class="re"><b>不動産への影響</b>　子育て世帯の購入を後押しします。年明けの贈与は法律の成立を待つと安心です。結婚・子育て資金の一括贈与を考えていた家庭には、3月末の期限と、住宅資金贈与との使い分けを案内しましょう。</div><div class="tags"><span class="imp">影響度 <i><s class="on"></s><s class="on"></s><s></s></i> 中</span><span class="src">出典：<a href="https://chester-tax.com/column/44654.html">チェスターNEWS（令和9年度税制改正大綱 資産税関係の要点、12月18日）</a> ／ <a href="https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/20261225taikou.pdf">財務省（令和9年度税制改正の大綱、12月25日閣議決定）</a></span></div></div><div class="item"><h3>新築マンションの超短期の転売に52%の課税へ　2028・2029年の売却が対象（大綱）</h3><p>大綱では、新築マンションを買ってから翌年の終わりまでに売った場合、個人は所得税<b>40%</b>と住民税<b>12%</b>の合計<b>52%</b>の税をかけます。今の短期の売却（5年以下）は約<b>39%</b>です。法人は売却益の<b>10%</b>を法人税に上乗せします。</p><p>対象は<b>2028年</b>と<b>2029年</b>の売却です（法律の成立が前提）。投機的な転売を抑え、実際に住む人が買いやすくする狙いです。</p><div class="re"><b>不動産への影響</b>　新築の短期転売を目的にした買いは減りそうです。人気の物件の抽選の倍率や、完成後すぐの中古の売り出しが落ち着く可能性があります。新築を買うお客さまには、売る時期で税が大きく変わることを伝えましょう。</div><div class="tags"><span class="imp">影響度 <i><s class="on"></s><s class="on"></s><s></s></i> 中</span><span class="src">出典：<a href="https://media.crefty.jp/column/fy2027-tax-reform-outline-summary-2026/">税理士法人クレフティ（2027年度税制改正大綱のポイントまとめ、12月18日）</a> ／ <a href="https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/20261225taikou.pdf">財務省（令和9年度税制改正の大綱、12月25日閣議決定）</a></span></div></div><div class="item"><h3>相続した空き家の3,000万円控除、4年延長し対象を2001年末の建物まで広げる　控除額が減る場合も（大綱）</h3><p>相続した空き家を売ったときの<b>3,000万円</b>の特別控除は、期限を<b>4年</b>延ばします。対象の建物は、今の<b>1981年5月31日</b>以前の建物に加え、<b>1981年6月1日〜2001年12月31日</b>に建てた建物も入ります。</p><p>ただし、新しく対象になる建物の控除は原則<b>2,000万円</b>です。相続から3年たつ年に売る場合は、1981年5月以前の建物で<b>2,000万円</b>、新しい対象で<b>1,500万円</b>に減ります。<b>2028年1月1日</b>以後の売却から適用です（大綱）。</p><div class="re"><b>不動産への影響</b>　相続した実家の売却の相談が増えそうです。築25〜45年の家も対象になるため、空き家の売り物件が増える可能性があります。売る時期で控除額が変わるので、相続の時期と売却の予定を早めに確かめましょう。</div><div class="tags"><span class="imp">影響度 <i><s class="on"></s><s class="on"></s><s></s></i> 中</span><span class="src">出典：<a href="https://chester-tax.com/column/44654.html">チェスターNEWS（令和9年度税制改正大綱 資産税関係の要点、12月18日）</a></span></div></div></div></section>
+<section class="sec" id="j-rate"><h2>金利・住宅ローン</h2><div class="cmp"><div><div class="item"><h3>長期金利は2.771%で年越し　前日比−0.009pt　1カ月で+0.131pt</h3><p><b>30日</b>の長期金利（10年国債の利回り）は<b>2.771%</b>でした。前の営業日の<b>2.780%</b>より<b>0.009pt</b>下がりました。債券の先物は<b>126円52銭</b>で取引を終えました（財経新聞）。</p><p>1カ月前（<b>11月30日</b>）の<b>2.640%</b>と比べると<b>0.131pt</b>高い水準です。米国の金利の上昇と、日銀の追加の利上げの見方が支えています。</p><div class="re"><b>不動産への影響</b>　長期金利は固定型の住宅ローンの基準です。1月の固定金利は下がりましたが、年末に長期金利が上がった分、2月の固定金利は上がる可能性があります。</div><div class="tags"><span class="imp">影響度 <i><s class="on"></s><s class="on"></s><s></s></i> 中</span><span class="src">出典：<a href="https://www.zaikei.co.jp/article/20261230/885072.html">財経新聞（12月30日日本国債市場：債券先物は126円52銭で取引終了、12月30日）</a> ／ <a href="https://www.oanda.jp/lab-education/market_news/kn_2026113001001298/">共同通信（OANDA、長期金利は横ばい、11月30日）</a></span></div></div><div class="item"><h3>日銀「主な意見」、利上げを続ける意見が目立つ　次は1月21〜22日の会合　3月の利上げを予想する声も</h3><p>日銀は<b>12月28日</b>、<b>12月17〜18日</b>の会合の「主な意見」を出しました。この会合で政策金利は<b>1.50%</b>程度に上がりました（賛成7、反対2）。「金融環境はまだ緩和的で、利上げを続けるべきだ」という意見や、円安による物価の上昇を心配する意見がありました（EBC）。</p><p>市場では、<b>2027年3月</b>までに追加の利上げがある確率を約<b>70%</b>とみています（予想）。次の会合は<b>1月21〜22日</b>です。</p><div class="re"><b>不動産への影響</b>　政策金利が上がると、変動型の住宅ローン金利の基準（短期プライムレート）も上がります。変動型で借りる人には、2027年も金利が上がる前提で返済の計画を立てるよう案内しましょう。</div><div class="tags"><span class="imp">影響度 <i><s class="on"></s><s class="on"></s><s></s></i> 中</span><span class="src">出典：<a href="https://www.ebc.com/jp/forex/324029.html">EBC（日銀12月会合の主な意見を分析、12月28日）</a></span></div></div><div class="item"><h3>フラット35、2027年度は引き下げ幅を最大1.5ptに　10年だけ固定する新商品も（国交省）</h3><p>国土交通省は<b>12月25日</b>、フラット35の当初5年の金利の引き下げ幅を、2027年度に今の最大<b>1.0pt</b>から最大<b>1.5pt</b>に広げると発表しました。子育て世帯や若い夫婦が、省エネ性能の高い住宅や子育て向けの中古住宅を買う場合の優遇を加えます。</p><p>最初の10年だけ金利を固定する新しいローンも作ります。優遇を最大に使うと当初5年は<b>1.85%</b>程度になる試算です。2027年春から秋に始める予定です（MediaDogs）。</p><div class="re"><b>不動産への影響</b>　子育て世帯の新築・中古の購入を後押しします。いつの申し込みから対象になるかはまだ決まっていません。購入時期を迷うお客さまには、続報を待って比べることも選択肢と伝えましょう。</div><div class="tags"><span class="imp">影響度 <i><s class="on"></s><s class="on"></s><s></s></i> 中</span><span class="src">出典：<a href="https://mediadogs.jp/2026/12/26/flat35-rate-cut-2027/">MediaDogs（フラット35の金利引き下げ、2027年度から最大1.5%に、12月26日）</a></span></div></div></div><div class="chart" aria-label="住宅ローン金利の指標"><h3>住宅ローン金利の指標</h3><p class="s">12月の水準と1月の動き</p><div class="rates" id="rates"></div><p class="note">フラット35は返済期間21〜35年・融資率9割以下の最低金利。変動金利（最低）は新規借入の最低水準で、1月分は月初に発表されます。フラット35の1月の値は予想です。</p></div></div></section>
+<section class="sec" id="j-market"><h2>不動産市場</h2><div class="grid"><div class="item"><h3>23区の中古マンションの売り出し価格、6カ月続けて下落　11月は1億2,152万円　首都圏も31カ月ぶりに下落</h3><p>東京カンテイ（不動産の調査会社）によると、11月の東京23区の中古マンションの売り出し価格（70㎡あたり）は<b>1億2,152万円</b>でした。前の月より<b>2.2%</b>下がり、<b>6カ月</b>続けての下落です。前の年よりは<b>5.8%</b>高いものの、上がり幅は前の月の<b>11.1%</b>から縮みました。</p><p>都心6区は<b>1億7,146万円</b>（<b>−2.1%</b>）でした。首都圏全体は<b>7,782万円</b>（<b>−0.5%</b>）で、<b>31カ月</b>ぶりに下がりました（住宅新報、<b>12月22日</b>）。</p><div class="re"><b>不動産への影響</b>　売り出し価格の下落は、売り手が値段を下げ始めたことを示します。相続評価の見直しと金利の上昇で、買い手は様子見です。売主には、相場に合った価格で早めに売るか、時期をずらすかを比べて示しましょう。</div><div class="tags"><span class="imp">影響度 <i><s class="on"></s><s class="on"></s><s class="on"></s></i> 大</span><span class="src">出典：<a href="https://www.jutaku-s.com/newsp/id/107451">住宅新報（東京カンテイ 11月中古マンション価格 首都圏31カ月ぶり下落、12月22日）</a> ／ <a href="https://news.ksb.co.jp/ann/article/17149204">テレビ朝日系（ANN）（23区中古マンション価格も下落局面に 6カ月連続で値下がり）</a></span></div></div><div class="item"><h3>都心3区の中古マンション、成約の単価は前の年より15.2%下落　売り出し件数は78.2%増</h3><p>東日本不動産流通機構（レインズ）の11月の数字を集めた分析によると、東京都区部の中古マンションの成約の1㎡あたりの値段は<b>121.61万円</b>で、前の年より<b>7.1%</b>下がりました。売り出し中の件数は<b>30,054件</b>で、<b>56.6%</b>増えました。</p><p>千代田・中央・港の都心3区では、成約の単価が<b>203.96万円</b>（<b>−15.2%</b>）、売り出し件数は<b>78.2%</b>増えました（日本財務戦略センター）。この分析は、5年以内に買った賃貸物件の相続評価が上がるため、相続のために持ち続ける理由が薄くなるとしています。</p><div class="re"><b>不動産への影響</b>　都心の高い物件ほど、売りたい人が増え、値段の調整が進んでいます。相続対策で買った都心の物件の持ち主から、売却の相談が増えそうです。買い手には交渉の余地が大きい時期です。</div><div class="tags"><span class="imp">影響度 <i><s class="on"></s><s class="on"></s><s></s></i> 中</span><span class="src">出典：<a href="https://jfsc.jp/research/tokyo-property-sell-in-2027/">日本財務戦略センター（都心のマンションは2027年のうちに売り切るべきか）</a> ／ <a href="https://www.reins.or.jp/pdf/trend/mw/mw_202611_summary.pdf">東日本不動産流通機構（月例速報 マーケットウォッチ 2026年11月度）</a></span></div></div></div></section>
+<section class="sec" id="j-econ"><h2>経済・政治</h2><div class="grid"><div class="item"><h3>大納会の日経平均は61,060円　1年で10,721円上がり、上げ幅は2年続けて過去最大</h3><p><b>30日</b>の日経平均は、前の営業日より<b>304円65銭</b>高い<b>61,060円46銭</b>で、年内の取引を終えました。年末の値として3年続けて最高です。TOPIXは<b>3,981.45</b>（<b>+24.83</b>）でした。原油安で自動車や海運の株が買われました（ATPAGES）。</p><p>1年間で<b>10,720円98銭</b>（<b>+21.3%</b>）上がりました。最高値は<b>6月25日</b>の<b>72,366円</b>、最安値は<b>3月31日</b>の<b>51,064円</b>で、値動きの大きい1年でした（ニッキン）。年明けの大発会は<b>1月4日</b>（月）です。</p><div class="re"><b>不動産への影響</b>　株価が高い水準で年を越したことは、資産のある層の住宅や投資用不動産の需要を支えます。一方で、高値から約15%下にあり、株の利益で不動産を買う動きは慎重になりやすいです。</div><div class="tags"><span class="imp">影響度 <i><s class="on"></s><s></s><s></s></i> 小</span><span class="src">出典：<a href="https://atpages.jp/tokyo-close-nikkei-61060-record-year-gain-data-desk-2026-12-30/">ATPAGES（日経平均6万1060円で越年、年間上げ幅は過去最大、12月30日）</a> ／ <a href="https://www.nikkinonline.com/article/449907">ニッキン（東証で大納会、日経平均年末終値は6万1060円、12月30日）</a></span></div></div><div class="item"><h3>円は162円45銭、少し円高に　163円に近づき為替介入への警戒も</h3><p><b>30日</b>の東京市場の円相場は、午後5時で<b>1ドル=162円45〜48銭</b>でした。前の日より<b>23銭</b>の円高です。米国の追加の利上げの見方でドルが買われた後、年末年始を前にドルを売る動きが出ました（共同通信）。</p><p>1ドル=163円に近づく中、政府・日銀の為替介入を警戒する声もありました。1カ月前（<b>11月30日</b>）の<b>159円62銭</b>より<b>2円83銭</b>の円安です。</p><div class="re"><b>不動産への影響</b>　円安が続くと、輸入する資材の値段が上がり、建築費が下がりにくくなります。物価の上振れは日銀の利上げの理由にもなり、住宅ローン金利に響きます。</div><div class="tags"><span class="imp">影響度 <i><s class="on"></s><s class="on"></s><s></s></i> 中</span><span class="src">出典：<a href="https://www.oanda.jp/lab-education/market_news/kn_2026123001000922/">共同通信（OANDA、東京円、162円台半ば、12月30日）</a> ／ <a href="https://news.web.nhk/newsweb/na/nd-20261230de99523">NHK（円相場 162円台の水準 米のキューバ攻撃で“有事のドル買い”、12月30日）</a></span></div></div><div class="item"><h3>通常国会は1月21日召集で調整　過去最大151兆6,587億円の予算案と税制の法律案を審議</h3><p>政府・与党は、2027年の通常国会を<b>1月21日</b>に召集する方向で調整しています（報道）。2027年度の予算案（一般会計<b>151兆6,587億円</b>）と、2026年度の第2次補正予算案（<b>14兆1,055億円</b>）は<b>12月25日</b>に閣議決定されました。</p><p>税制改正の法律案は予算と一緒に審議されます。年度内に成立させるため、政府・与党は2月末の衆議院の通過を目指すとみられています（見込み）。</p><div class="re"><b>不動産への影響</b>　事業承継の新特例や新築の短期転売の課税、空き家特例の見直しは、この国会で法律が成立して確定します。国会の日程が遅れると、細かい要件が決まるのも遅れます。</div><div class="tags"><span class="imp">影響度 <i><s class="on"></s><s class="on"></s><s></s></i> 中</span><span class="src">出典：<a href="https://news.ksb.co.jp/ann/article/17165626">テレビ朝日系（ANN）（通常国会召集 1月21日を軸に調整）</a> ／ <a href="https://civic-ai.xyz/articles/tsujo-kokkai-2027">civic-ai（通常国会2027はいつから？予算・税制の審議日程、12月25日時点）</a></span></div></div></div></section>
+    <section class="sec" id="j-cal"><h2>今後の予定（国内）</h2><ul class="cal" id="calJ"></ul></section>
+  </div>
+
+  <!-- ===== 国際経済 ===== -->
+  <div class="view" id="v-world" hidden>
+    <section class="brief" aria-label="国際経済の3行まとめ"><h2>国際経済の3行まとめ</h2><ol><li>FRBの12月の会合の議事要旨で、ほぼ全員が「追加の利上げが必要」との考えでした。ダウ平均は<b>493ドル</b>安の<b>49,962ドル</b>で、5万ドルを割りました。</li><li>トランプ大統領はキューバへの攻撃を正当化し、ルビオ国務長官は追加の軍事行動の可能性を警告しました。</li><li>ホルムズ海峡でタンカー<b>4隻</b>が触雷したとイランが発表しました（未確認）。原油（WTI）は<b>77.28ドル</b>で5日続けて下がりました。</li></ol></section>
+<article class="lead" id="w-top"><div><span class="kicker">国際一面 ・ 米国の金融政策</span><h1>FRB議事要旨「ほぼ全員が追加の利上げ必要」　ダウは493ドル安で5万ドル割れ　2027年も利上げ続く見方強まる</h1><p>FRB（米国の中央銀行）は日本時間<b>31日</b>午前4時、<b>12月8〜9日</b>の会合（FOMC）の議事要旨を出しました。経済が予想どおりに動けば、ほぼ全員が追加の利上げが必要との考えで一致しました（財経新聞）。数人は、9月の会合のときより金利の見通しを引き上げました（ザイFX！）。</p><p>12月の会合では政策金利を<b>0.25pt</b>上げました。2027年中に少なくとも<b>2回</b>の利上げが示されています。市場は<b>4月</b>までに2回の利上げをほぼ織り込んでいます（BigGo ファイナンス）。</p><p><b>30日</b>のニューヨーク市場では、ダウ平均が<b>49,962ドル</b>（<b>−493ドル</b>）、ナスダックが<b>24,730</b>（<b>−207</b>）と大きく下がりました。利上げのしすぎへの警戒に加え、キューバへの空爆やイランへの攻撃再開の心配も重荷でした。ドル円は<b>162円40銭</b>で終えました。米国の10年国債の利回りは<b>29日</b>に<b>5.064%</b>で、5%台が続いています（外為どっとコム）。</p><div class="why"><b>不動産への影響</b>米国で利上げが続くと、日米の金利の差が縮まりにくく、円安が続きやすくなります。円安は海外の投資家には東京の不動産を割安に見せ、都心の大型物件の買いを支えます。一方で、資材やエネルギーの値段を通じて建築費を押し上げます。日本の長期金利も米国につられて上がりやすく、2月以降の固定型の住宅ローン金利に響きます。米国株の下落が続けば、富裕層の不動産の買いが慎重になる可能性もあります。</div><div class="tags"><span class="imp">影響度 <i><s class="on"></s><s class="on"></s><s></s></i> 中</span><span class="src">出典：<a href="https://www.zaikei.co.jp/article/20261231/885123.html">財経新聞（30日の米国市場ダイジェスト、12月31日）</a> ／ <a href="https://zai.diamond.jp/articles/-/501643">ザイFX！（フィスコ、FOMC議事要旨、12月31日）</a> ／ <a href="https://finance.biggo.jp/news/74d85eff-223f-427a-aabd-9244f635c1d8">BigGo ファイナンス（米FOMC議事要旨と日銀主な意見が来年の利上げ時期を左右）</a> ／ <a href="https://www.gaitame.com/media/entry/2026/12/30/090717">外為どっとコム（ドル/円今日の見通し、12月30日）</a></span></div></div><div class="chart" aria-label="米国の市場"><h3>米国の市場</h3><p class="s">12月30日のニューヨーク市場</p><div class="rates" id="c-lead-w"></div><p class="note">ダウ平均・ナスダック・ドル円・WTIは30日のニューヨーク市場の終値。米10年債の利回りは29日の値です。</p></div></article>
+<section class="sec" id="w-us"><h2>米国</h2><div class="grid"><div class="item"><h3>トランプ氏、キューバへの攻撃を正当化　ルビオ国務長官は「外交が進まなければ追加の軍事行動も」と警告</h3><p>トランプ大統領は<b>30日</b>までに、中南米の首脳らを前にキューバの独裁体制を批判し、攻撃を正当化しました。攻撃用ドローンなどで武装したキューバは海の輸送の脅威になり得るとして、「必要なあらゆる手段を取る」と述べました（名古屋テレビ）。</p><p>複数の米メディアによると、ルビオ国務長官はラウル・カストロ元議長の孫のロドリゲス氏と電話で話し、外交に進展がなければ追加の軍事行動を取る可能性があると警告しました。</p><div class="re"><b>不動産への影響</b>　対立が長引くと、軍事の費用で米国の財政赤字が広がり、米国の金利が上がりやすくなります。円安と建築費の上昇を通じて、日本の不動産にも響きます。</div><div class="tags"><span class="imp">影響度 <i><s class="on"></s><s class="on"></s><s></s></i> 中</span><span class="src">出典：<a href="https://www.nagoyatv.com/news/kokusai.html?id=000558898">名古屋テレビ（トランプ大統領 キューバの独裁体制を批判し攻撃正当化、12月30日）</a> ／ <a href="https://www.zaikei.co.jp/article/20261231/885123.html">財経新聞（30日の米国市場ダイジェスト、12月31日）</a></span></div></div><div class="item"><h3>米国の7年債の入札もやや不調　10年債の利回りは5.06%台で高止まり</h3><p><b>29日</b>の米国の7年国債の入札（<b>440億ドル</b>）では、買いたい人の多さを示す応札倍率が<b>2.30倍</b>で、前回の<b>2.43倍</b>より下がりました。10年国債の利回りは<b>5.0642%</b>（<b>+0.0406pt</b>）、2年国債は<b>4.8620%</b>でした（外為どっとコム）。</p><p>キューバの情勢で財政が悪くなるとの見方が、長期の金利を押し上げています。<b>30日</b>は長期金利が下がる場面もありました（財経新聞）。</p><div class="re"><b>不動産への影響</b>　米国の長期金利は世界の不動産の利回りの基準です。高止まりが続くと、海外の不動産ファンドが求める利回りも上がり、東京の大型物件の値段の伸びを抑える方向に働きます。</div><div class="tags"><span class="imp">影響度 <i><s class="on"></s><s class="on"></s><s></s></i> 中</span><span class="src">出典：<a href="https://www.gaitame.com/media/entry/2026/12/30/090717">外為どっとコム（ドル/円今日の見通し、12月30日）</a> ／ <a href="https://www.zaikei.co.jp/article/20261231/885123.html">財経新聞（30日の米国市場ダイジェスト、12月31日）</a></span></div></div></div></section>
+<section class="sec" id="w-world"><h2>中東・中国・欧州</h2><div class="grid"><div class="item"><h3>ホルムズ海峡でタンカー4隻が触雷とイランが発表　米国の攻撃再開の報道も　原油は5日続落の77.28ドル</h3><p>イラン側は、<b>29日</b>夜以降にホルムズ海峡の東部でタンカー<b>4隻</b>が機雷に触れたと発表しました。米国のアクシオスは、トランプ大統領がイランへの大規模な作戦の再開を検討していると報じています。触雷が本当か、米国が作戦を再開するかはまだ分かっていません（GlobalEye24）。</p><p>一方、原油（WTI、2月もの）は<b>1バレル77.28ドル</b>で、<b>1.65ドル</b>（<b>2.09%</b>）下がり、5日続けて下がりました。米国の原油の在庫が予想より増えたためです（財経新聞）。イランは<b>1月1日</b>から海峡の通航を制限すると予告しています。</p><div class="re"><b>不動産への影響</b>　原油が80ドルを下回って落ち着けば、電気代や資材の値段の上昇は和らぎます。ただ、海峡で被害が確かめられたり、米国が攻撃を再開したりすれば、原油が急に上がるおそれがあります。</div><div class="tags"><span class="imp">影響度 <i><s class="on"></s><s class="on"></s><s></s></i> 中</span><span class="src">出典：<a href="https://globaleye24.com/ja/news/four-tankers-hit-mines-in-eastern-hormuz-7592">GlobalEye24（タンカー4隻、ホルムズ海峡東部で触雷、12月30日）</a> ／ <a href="https://www.zaikei.co.jp/article/20261231/885123.html">財経新聞（30日の米国市場ダイジェスト、12月31日）</a></span></div></div><div class="item"><h3>中国の不動産の投資は1〜11月で22.1%減　大手の万科は「限定的なデフォルト」に</h3><p>中国の国家統計局によると、1〜11月の不動産の開発投資は<b>6兆761億元</b>で、前の年より<b>22.1%</b>減りました。格付け会社のフィッチは<b>12月17日</b>、大手の万科の格付けを「限定的なデフォルト（RD）」に下げました。<b>12月15日</b>に<b>12億元</b>の債務を払えなかったためです。</p><p>一方、上海の中古住宅の価格は11月に前の年より<b>3.3%</b>上がり、下げ止まりの動きもあります（月報による集計）。</p><div class="re"><b>不動産への影響</b>　中国の不動産の不況が続くと、鉄などの資材の値段は上がりにくくなります。中国の富裕層のお金が海外へ向かい、東京の不動産の買いにつながる面もあります。</div><div class="tags"><span class="imp">影響度 <i><s class="on"></s><s></s><s></s></i> 小</span><span class="src">出典：<a href="https://github.com/zhenya-zhu/buddy_workspace/issues/13">上海の住宅価格と債務の月報（2026年12月、国家統計局・フィッチの公表値を集計）</a></span></div></div><div class="item"><h3>ユーロは1ドル=1.06ドル台で年初来の安値　米欧の金利の差と欧州の景気の心配</h3><p><b>30日</b>の外国為替市場で、ユーロは一時<b>1.0606ドル</b>まで下がり、年初来の安値を更新しました。米国の利上げの見方と、欧州の景気の先行きへの心配が重荷です。ユーロ円は<b>172円</b>台でした（BigGo ファイナンス）。</p><p>ECB（欧州中央銀行）は<b>12月</b>に預金金利を<b>2.75%</b>へ上げました。次の理事会は<b>2月4日</b>です。</p><div class="re"><b>不動産への影響</b>　欧州の景気の減速は、世界の投資のお金の流れを変えます。欧州の投資家が東京の不動産を買う力はやや弱まる一方、相対的に安定した日本の物件への関心は続きそうです。</div><div class="tags"><span class="imp">影響度 <i><s class="on"></s><s></s><s></s></i> 小</span><span class="src">出典：<a href="https://finance.biggo.jp/news/5da93a48-b0b0-486d-92fe-d297cd7e23ee">BigGo ファイナンス（ユーロ、年初来安値圏で弱含み、12月30日）</a> ／ <a href="https://www.oanda.jp/lab-education/market_news/ecb-dec-2026-review/">OANDA（ECB理事会 12月は2.75%へ利上げ）</a></span></div></div></div></section>
+    <section class="sec" id="w-cal"><h2>今後の予定（海外）</h2><ul class="cal" id="calW"></ul></section>
+  </div>
+
+  <section class="share" aria-label="共有">
+    <p>チームに共有：「LINEで送る」で全文版とこのページのリンクが送れます。PDFもここから開けます。</p>
+    <a class="btn line" id="lineBtn" href="#">LINEで送る</a>
+    <button class="btn" id="copyBtn" type="button">全文をコピー</button>
+    <a class="btn" href="../pdf/kuwana-2026-12-31.pdf">PDFで見る</a>
+    <a class="btn" href="./">過去の号</a>
+    <span class="toast" id="toast" role="status"></span>
+  </section>
+
+  <footer>
+    2026年12月31日7時時点で公開されている報道と公的資料をもとに作成しました。東京市場は12月31日から1月3日まで休みのため、市場の指標は直近の営業日の12月30日（水）の値です（日経平均は大納会の大引け、長期金利は新発10年国債の利回り）。ドル円は東京市場の午後5時の値（共同通信、162円45〜48銭）で、前日比は29日の午後5時との比較です。「前日比」の日経平均と長期金利は12月29日（60,755円、2.780%）との比較です。「1カ月前比」は11月30日（日経平均60,071円、長期金利2.640%、ドル円は東京午後5時159.62円）との比較です。変動金利とフラット35の最低金利は12月分で、1月分は月初に発表されます。1月のフラット35の値は予想です。大手5行の1月の住宅ローン金利は12月30日の発表の報道によります。23区の新築マンション価格は不動産経済研究所の11月分で、前月比は10月の1億2,937万円との比較です。中古マンションの売り出し価格は東京カンテイ、成約の数字は東日本不動産流通機構の11月度の数字です。通常国会の召集日は報道による調整中の日程です。税制改正大綱は12月25日に閣議決定され、法律案が国会で成立して確定します。細かい条件は政省令・通達で決まります。貸付用不動産の評価は国税庁が12月21日に公表した通達によります。イラン側の発表は独自に確認されていません。個別の税務判断は税理士にご確認ください。
+  </footer>
+</main>
+
+<div class="dock" aria-label="共有"><a class="btn line" id="lineBtn2" href="#">LINEで送る</a><a class="btn" href="../pdf/kuwana-2026-12-31.pdf">PDF</a></div>
+
+<script>
+{
+  const URL_PAGE = "https://ukai-koh987.github.io/kuwana-choukan/";
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+  // 指標ボード：全タイル共通で2行の比較。c = 色（dn=下落・悪化, up=上昇・低下, fl=変化なし）
+  const board = [{"k": "日経平均", "t": "12月30日 終値（大納会）", "v": "61,060", "u": "円", "r": [["前日比", "+305円（+0.5%）", "up"], ["1カ月前比", "+990円（+1.6%）", "up"]]}, {"k": "ドル円", "t": "12月30日 東京17時", "v": "162.45", "u": "円", "r": [["前日比", "−0.23円（円高）", "up"], ["1カ月前比", "+2.83円（円安）", "dn"]]}, {"k": "長期金利（10年）", "t": "12月30日", "v": "2.771", "u": "%", "r": [["前日比", "−0.009pt", "up"], ["1カ月前比", "+0.131pt", "dn"]]}, {"k": "変動金利（最低）", "t": "12月 新規借入", "v": "1.195", "u": "%", "r": [["前月比", "±0pt", "fl"], ["前月", "1.195%", "fl"]]}, {"k": "フラット35（最低）", "t": "12月 新規借入", "v": "3.85", "u": "%", "r": [["前月比", "+0.04pt", "dn"], ["前月", "3.81%", "fl"]]}, {"k": "23区 新築マンション", "t": "11月 平均価格", "v": "1億4,385", "u": "万円", "r": [["前月比", "+1,448万円（+11.2%）", "dn"], ["前月", "1億2,937万円", "fl"]]}];
+  document.getElementById("board").innerHTML = board.map(b =>
+    `<div class="tile"><div class="k">${esc(b.k)}</div><div class="t">${esc(b.t)}</div><div class="v">${esc(b.v)}<small>${esc(b.u)}</small></div><dl class="cmp2">${b.r.map(([l,x,c]) => `<dt>${esc(l)}</dt><dd class="${c}">${esc(x)}</dd>`).join("")}</dl></div>`).join("");
+
+  // 図：bars = 横棒（max は棒の最大値）、tiles = 数字のカード
+  const charts = [{"id": "c-lead-j", "type": "bars", "max": 4.5, "items": [{"k": "みずほ", "v": 3.35, "t": "3.350%"}, {"k": "三菱UFJ", "v": 3.43, "t": "3.430%"}, {"k": "三井住友", "v": 3.6, "t": "3.600%"}, {"k": "りそな", "v": 4.145, "t": "4.145%", "hot": true}, {"k": "三井住友信託", "v": 4.275, "t": "4.275%"}]}, {"id": "c-lead-w", "type": "tiles", "items": [{"k": "ダウ平均", "v": "49,962ドル", "e": "−493ドル（5万ドル割れ）", "c": "dn"}, {"k": "ナスダック", "v": "24,730", "e": "−207（大幅続落）", "c": "dn"}, {"k": "ドル円（NY終値）", "v": "162.40円", "e": "東京17時は162.45円", "c": "fl"}, {"k": "WTI原油", "v": "77.28ドル", "e": "−1.65ドル（−2.09%）・5日続落", "c": "up"}]}, {"id": "rates", "type": "tiles", "items": [{"k": "フラット35 最低（12月）", "v": "3.85%", "e": "1月は3.55〜3.59%の予想", "c": "fl"}, {"k": "変動金利 最低（12月）", "v": "1.195%", "e": "前月比 ±0pt（前月 1.195%）", "c": "fl"}, {"k": "長期金利（12月30日）", "v": "2.771%", "e": "前日比 −0.009pt", "c": "up"}, {"k": "日銀の政策金利", "v": "1.50%程度", "e": "12月に+0.25pt・次は1月21〜22日", "c": "dn"}]}];
+  charts.forEach(c => {
+    const el = document.getElementById(c.id); if (!el) return;
+    if (c.type === "dbars") el.innerHTML = c.items.map(b =>
+      `<div class="drow"><span class="l">${esc(b.k)}</span><span class="n">${b.v<0?`<i style="width:${-b.v/c.max*100}%"></i>`:""}</span><span class="p">${b.v>0?`<i style="width:${b.v/c.max*100}%"></i>`:""}</span><span class="v">${esc(b.t)}</span></div>`).join("");
+    else if (c.type === "bars") el.innerHTML = c.items.map(b =>
+      `<div class="bar${b.hot?" hot":""}"><span>${esc(b.k)}</span><span class="t"><span class="f" style="width:${b.v/c.max*100}%"></span></span><span class="v">${esc(b.t)}</span></div>`).join("");
+    else el.innerHTML = c.items.map(r =>
+      `<div class="rate"><span>${esc(r.k)}</span><b>${esc(r.v)}</b><em class="${r.c}">${esc(r.e)}</em></div>`).join("");
+  });
+
+  const calJ = [{"d": "12月31日（木）", "t": "今の住宅資金贈与の非課税の期限／年内の贈与の最終日", "s": "1月からは3年延長の予定（法律の成立が前提）"}, {"d": "2027年1月1日（金）", "t": "貸付用不動産の新しい相続税評価が始まる", "s": "5年以内に買った賃貸物件は原則として買った値段をもとに評価"}, {"d": "2027年1月4日（月）", "t": "東京市場の大発会／法務局の受付再開", "s": ""}, {"d": "2027年1月初め", "t": "1月のフラット35金利・ネット銀行の変動金利の発表", "s": "フラット35は3.55〜3.59%の予想（12月は3.85%）"}, {"d": "2027年1月21日（木）", "t": "通常国会の召集（調整中）", "s": "予算案と税制改正の法律案（事業承継の新特例・非上場株のリース対策・短期転売の課税など）"}, {"d": "2027年1月21〜22日", "t": "日銀の金融政策決定会合（物価の見通しを公表）", "s": ""}, {"d": "2027年2月1日（月）", "t": "三菱UFJ・みずほの短プラ2.875%（三井住友は2月8日）", "s": "変動型住宅ローンは4月か7月の返済分から"}, {"d": "2027年2月末", "t": "予算案・税制の法律案の衆議院の通過の目標（見込み）", "s": ""}, {"d": "2027年3月", "t": "日銀の金融政策決定会合", "s": "3月までの追加の利上げの確率は約70%（市場の予想）"}, {"d": "2027年3月末", "t": "税制改正の法律の成立の目安（例年）", "s": "成立で大綱の内容が確定"}, {"d": "2027年3月31日（水）", "t": "結婚・子育て資金の一括贈与の非課税が終わる（延長なし）", "s": ""}, {"d": "2027年4月1日（木）", "t": "固定資産税の新しい評価額の縦覧が始まる（評価替えの年）", "s": "納税通知書は春から初夏"}, {"d": "2027年9月30日（木）", "t": "事業承継税制の今の特例承継計画の提出期限（延長なし）", "s": ""}, {"d": "2027年12月31日（金）", "t": "事業承継の今の特例の期限", "s": ""}, {"d": "2028年1月1日", "t": "事業承継の新特例・非上場株のリース対策・空き家特例の見直しが始まる（大綱）", "s": "新築の超短期転売の52%課税は2028・2029年の売却が対象"}, {"d": "今後3年程度", "t": "非上場株の評価全体の見直しの論点整理", "s": "類似業種比準方式などの見直しの中身は未定"}];
+  const calW = [{"d": "2027年1月1日（金）", "t": "イランのホルムズ海峡の通航制限が始まる（予告）", "s": "原油の値段に注意"}, {"d": "2027年1月3日（日）", "t": "今の米国議会（第119議会）が終わり、新しい議会が始まる", "s": ""}, {"d": "2027年1月26〜27日", "t": "FOMC（米国の金融政策の会合）", "s": "議事要旨ではほぼ全員が追加の利上げが必要との考え"}, {"d": "2027年2月4日（木）", "t": "ECBの理事会", "s": "12月に2.75%へ利上げ"}, {"d": "2027年2月9日（火）", "t": "AI大手5社のトップが米下院の公聴会で証言（予定）", "s": ""}, {"d": "2027年3月19日（金）", "t": "米国のつなぎ予算の期限", "s": ""}, {"d": "2027年7月10日（土）", "t": "米中の貿易休戦の新しい期限", "s": ""}];
+  const cal = (id, a) => document.getElementById(id).innerHTML = a.map(c =>
+    `<li><time>${esc(c.d)}</time><span>${esc(c.t)}<small>${esc(c.s)}</small></span></li>`).join("");
+  cal("calJ", calJ); cal("calW", calW);
+
+  // ページ切り替え（#japan / #world）とセクションリンク
+  const subs = {"japan": [["j-top", "一面"], ["j-tax", "税制"], ["j-rate", "金利・住宅ローン"], ["j-market", "不動産市場"], ["j-econ", "経済・政治"], ["j-cal", "予定"]], "world": [["w-top", "米国の金融政策"], ["w-us", "米国"], ["w-world", "中東・中国・欧州"], ["w-cal", "予定"]]};
+  const show = () => {
+    const v = location.hash === "#world" ? "world" : "japan";
+    document.getElementById("v-japan").hidden = v !== "japan";
+    document.getElementById("v-world").hidden = v !== "world";
+    document.querySelectorAll(".tab").forEach(t => { if (t.dataset.v === v) t.setAttribute("aria-current","page"); else t.removeAttribute("aria-current"); });
+    document.getElementById("sub").innerHTML = subs[v].map(([id, n]) => `<button type="button" data-go="${id}">${esc(n)}</button>`).join("");
+  };
+  document.getElementById("sub").addEventListener("click", e => {
+    const b = e.target.closest("button[data-go]"); if (!b) return;
+    document.getElementById(b.dataset.go)?.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block:"start"});
+  });
+  window.addEventListener("hashchange", () => { show(); window.scrollTo(0, 0); });
+  show();
+
+  // 共有用テキスト：リンクを開けなくても内容が分かる「全文版」
+  const text = [
+    "【KUWANA朝刊】2026年12月31日（木）",
+    "",
+    "■今日の3行まとめ",
+    "1. 税制：賃貸物件の新しい相続評価はあす1月1日から。今の住宅資金贈与の非課税は今日が期限",
+    "2. 1月の住宅ローン10年固定、三菱UFJなど3行が下げ、りそなは+0.330pt",
+    "3. 国際：FRB議事要旨「ほぼ全員が追加利上げ必要」、ダウ493ドル安で5万ドル割れ",
+    "",
+    "■指標（市場は12月30日）",
+    "日経平均 61,060円（前日比 +305円（+0.5%）／1カ月前比 +1.6%）",
+    "ドル円 162.45円（前日比 −0.23円（円高）／1カ月前比 +2.83円（円安））",
+    "長期金利 2.771%（前日比 −0.009pt／1カ月前比 +0.131pt）",
+    "変動金利（最低）1.195%（12月・前月比 ±0pt）",
+    "フラット35（最低）3.85%（12月・前月比 +0.04pt）",
+    "23区新築マンション 1億4,385万円（11月・前月比 +11.2%）",
+    "",
+    "■相続・事業承継ウォッチ",
+    "新しい決定はなし。あす1月1日から5年以内に買った賃貸物件は原則、買った値段で評価。",
+    "事業承継の新特例と非上場株のリース対策は、1月21日召集で調整中の国会で法律成立後に確定。",
+    "",
+    "■税制",
+    "【大】相続・事業承継ウォッチ：新評価はあすから、事業承継は国会待ち",
+    "【中】住宅資金贈与の非課税、今の制度は今日まで",
+    "【中】新築マンションの超短期転売に52%課税（2028・2029年の売却）",
+    "【中】空き家の3,000万円控除、4年延長・対象拡大",
+    "",
+    "■金利・住宅ローン",
+    "【中】一面：1月の10年固定、3行下げ・りそな上げ",
+    "【中】長期金利2.771%で年越し",
+    "【中】フラット35、2027年度は引き下げ最大1.5ptに",
+    "",
+    "■不動産市場",
+    "【大】23区中古マンション売り出し価格、6カ月連続下落",
+    "【中】都心3区の中古、成約単価15.2%減・売り出し78.2%増",
+    "",
+    "■経済・政治",
+    "【小】大納会の日経平均61,060円、年間上げ幅は過去最大",
+    "【中】円は162円45銭、介入への警戒も",
+    "【中】通常国会は1月21日召集で調整",
+    "",
+    "■国際経済",
+    "【中】FRB議事要旨で追加利上げ支持、ダウ49,962ドル",
+    "【中】トランプ氏、キューバ攻撃を正当化",
+    "【中】ホルムズで触雷の発表（未確認）、WTIは77.28ドル",
+    "【小】中国の不動産投資22.1%減、万科がデフォルト",
+    "",
+    "■今後の予定",
+    "12月31日 住宅資金贈与の今の期限／1月1日 新評価開始",
+    "1月4日 大発会／21日 通常国会召集（調整中）／21〜22日 日銀会合／26〜27日 FOMC",
+    "",
+    "【大】【中】【小】は不動産への影響度です。",
+    "",
+    "紙面（グラフ・PDFあり）はこちら",
+    URL_PAGE
+  ].join("\n");
+  const lineHref = "https://line.me/R/share?text=" + encodeURIComponent(text);
+  ["lineBtn","lineBtn2"].forEach(id => { const a = document.getElementById(id); a.href = lineHref; a.target = "_blank"; a.rel = "noopener"; });
+  const toast = document.getElementById("toast");
+  const copy = async () => {
+    try { await navigator.clipboard.writeText(text); toast.textContent = "コピーしました。LINEのトークに貼り付けてください。"; }
+    catch (e) { toast.textContent = "コピーできませんでした。ページのURLを長押しして共有してください。"; }
+    document.getElementById("copyBtn").scrollIntoView({block:"nearest"});
+  };
+  document.getElementById("copyBtn").addEventListener("click", copy);
+}
+</script>
+</body>
+</html>
